@@ -1,0 +1,28 @@
+{
+  "TeamName": "Fixiki",
+  "Search": {
+    "MaxTestCasesToSearch": 5,
+    "MaxBuildsToSearch": 15,
+    "MaxRunsPerBuild": 10,
+    "MaxLegacyRunsPerBuild": 5
+  },
+  "Performance": {
+    "ProgressReportInterval": 25,
+    "ApiThrottleInterval": 5,
+    "ApiThrottleDelayMs": 100,
+    "MaxRulesInSummary": 3
+  },
+  "DirectSearch": {
+    "SearchRanges": [
+      { "Start": 3888300, "End": 3888400, "Step": 2, "Priority": 1 },
+      { "Start": 3888000, "End": 3888300, "Step": 3, "Priority": 2 },
+      { "Start": 3887500, "End": 3888000, "Step": 5, "Priority": 3 },
+      { "Start": 3887000, "End": 3887500, "Step": 10, "Priority": 4 },
+      { "Start": 3888400, "End": 3888600, "Step": 5, "Priority": 5 }
+    ]
+  },
+  "BuildConfig": {
+    "DefaultEstimatedBuildId": 150000,
+    "BuildIdMultiplier": 2
+  }
+}

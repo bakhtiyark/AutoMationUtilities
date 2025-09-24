@@ -1,0 +1,15 @@
+﻿{
+  "saveFolder": "C:\\Users\\C298861\\OneDrive - Thomson Reuters Incorporated\\Desktop\\apps\\adoutils\\analysis results",
+  "axeSourceFolderPath": "C:\\Users\\C298861\\OneDrive - Thomson Reuters Incorporated\\Desktop\\apps\\adoutils\\analysis results\\axesource",
+
+  "currentTestRun": {
+    "buildIds": [ ],
+    "RerunBuildIds": [],
+    "runDuration": "",
+    "runPostffix": ""
+  },
+  "previousTestRun": {
+    "buildId": "",
+    "runPostffix": ""
+  }
+}
